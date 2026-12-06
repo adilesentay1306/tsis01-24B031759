@@ -1,0 +1,211 @@
+[
+ {
+  "test_id": "T-01",
+  "ac_id": "AC-01",
+  "category": "language",
+  "steps": "On each of 4 pages click KK, RU, EN buttons",
+  "expected": "html lang and main text change for every click",
+  "actual": "all 12 switches OK",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-02",
+  "ac_id": "AC-01",
+  "category": "language",
+  "steps": "Compare keys in i18n-data.js for kk/ru/en and HTML fallback text",
+  "expected": "No empty or missing translation; HTML English text equals dictionary",
+  "actual": "87 keys x 3 languages complete; 79 keys used in HTML",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-03",
+  "ac_id": "AC-02",
+  "category": "language",
+  "steps": "Pick RU on Home, open Study via menu link, reload",
+  "expected": "Page stays Russian (html lang ru)",
+  "actual": "after navigation=ru, after reload=ru",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-04",
+  "ac_id": "AC-03",
+  "category": "content",
+  "steps": "Open Home; check intro, photo alt in 3 languages, education items",
+  "expected": "Intro and education visible; alt text non-empty",
+  "actual": "sections=[1, 1], alt lengths=[90, 105, 108], education items=2",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/t04_home_desktop_kk.png"
+ },
+ {
+  "test_id": "T-05",
+  "ac_id": "AC-04",
+  "category": "content",
+  "steps": "Open Study in EN; count subject cards; scan text for grades/GPA",
+  "expected": "13 subjects (6 current + 7 earlier); no grades",
+  "actual": "13 subject cards; grade-like strings: []",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/t05_study_desktop_en.png"
+ },
+ {
+  "test_id": "T-06",
+  "ac_id": "AC-05",
+  "category": "links",
+  "steps": "Read 3 project links; check https/_blank/noopener; send HTTP HEAD to each",
+  "expected": "3 https GitHub links with target=_blank rel=noopener, HTTP 200",
+  "actual": "attributes ok=True; HTTP status=[403, 403, 403]",
+  "result": "FAIL",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-07",
+  "ac_id": "AC-06",
+  "category": "forms",
+  "steps": "Open Contact; read contact links; look for form fields",
+  "expected": "Telegram, email, GitHub links; privacy section; no form fields",
+  "actual": "links=['https://t.me/aqecdl', 'mailto:a_yessentay@kbtu.kz', 'https://github.com/adilesentay1306']; privacy sections=1; form fields=0",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/t07_contact_desktop_en.png"
+ },
+ {
+  "test_id": "T-08",
+  "ac_id": "AC-07",
+  "category": "responsive",
+  "steps": "At 375 px tap menu button, then press Escape",
+  "expected": "Nav hidden, opens on tap, closes on Escape",
+  "actual": "initially hidden=True, opened=True, closed by Escape=True",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/t08_menu_open_mobile_ru.png"
+ },
+ {
+  "test_id": "T-09",
+  "ac_id": "AC-08",
+  "category": "responsive",
+  "steps": "Open 4 pages x 3 languages at 375 px; read scrollWidth",
+  "expected": "scrollWidth <= 375 everywhere",
+  "actual": "12 combinations <= 375 px",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/t09_study_mobile_kk.png"
+ },
+ {
+  "test_id": "T-10",
+  "ac_id": "AC-09",
+  "category": "language",
+  "steps": "For 4 pages and 3 languages read <title> and meta description; check charset and viewport",
+  "expected": "Title and description non-empty and different per language; Kazakh text in kk",
+  "actual": "12 distinct titles, charset+viewport present",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-11",
+  "ac_id": "",
+  "category": "accessibility",
+  "steps": "On 4 pages check alt, one h1, landmarks, skip link, first Tab stop",
+  "expected": "All present",
+  "actual": "all checks OK on 4 pages",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-12",
+  "ac_id": "",
+  "category": "security",
+  "steps": "Load 4 pages recording all network requests; grep src/ for http:// and password fields",
+  "expected": "Only same-origin requests; no http:// assets; no login",
+  "actual": "external requests=[]; http:// refs=[]; password fields=0",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-13",
+  "ac_id": "",
+  "category": "privacy",
+  "steps": "Scan src/ for student ID, phone numbers, GPA, address words; check photo EXIF",
+  "expected": "No private identifiers; photo has no EXIF metadata",
+  "actual": "hits=[]; photo EXIF present=False",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-14",
+  "ac_id": "",
+  "category": "links",
+  "steps": "Load each page, record console errors and 4xx responses, follow all internal links",
+  "expected": "No errors, no broken internal links",
+  "actual": "4 internal links OK, no console errors",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-15",
+  "ac_id": "",
+  "category": "responsive",
+  "steps": "At 1280x800 open 4 pages; check no horizontal scroll and language buttons in first screen",
+  "expected": "No horizontal scroll; buttons visible",
+  "actual": "OK on 4 pages",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-16",
+  "ac_id": "",
+  "category": "usability",
+  "steps": "At 375 px check KK/RU/EN buttons are visible without opening the menu",
+  "expected": "Visible on all pages",
+  "actual": "visible on 4 pages",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-17",
+  "ac_id": "AC-02",
+  "category": "language",
+  "steps": "Block localStorage; open Home with RU; follow nav links to Study, Life, Contact",
+  "expected": "Language stays ru on every page",
+  "actual": "html lang after each navigation=['ru', 'ru', 'ru']",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-18",
+  "ac_id": "",
+  "category": "security",
+  "steps": "Open 4 pages; read CSP meta tag and console errors",
+  "expected": "CSP with default-src 'self' on every page; no console errors",
+  "actual": "CSP present on 4 pages, no console errors",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-19",
+  "ac_id": "AC-07",
+  "category": "accessibility",
+  "steps": "At 375 px open menu, Tab into the first link, press Escape",
+  "expected": "Menu closes and focus returns to the menu button",
+  "actual": "menu hidden=True, focused element=menu",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ }
+]

@@ -1,0 +1,35 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,The chosen language is remembered across pages and reloads,high,1
+FR-03,FR,,Home page shows a short introduction a portrait photo and the language selector,high,1
+FR-04,FR,,Education section shows KBTU the major and the previous high school,high,1
+FR-05,FR,,Subjects section lists current and completed courses with short accurate descriptions and no grades,high,1
+FR-06,FR,,Projects section links to public GitHub repositories that open safely in a new tab,medium,1
+FR-07,FR,,Hobbies achievements and future plans are presented,medium,2
+FR-08,FR,,Contact page offers Telegram email and GitHub links and a short privacy statement,high,2
+FR-09,FR,,Page title meta description and html lang change with the selected language,medium,2
+FR-10,FR,,Navigation collapses into a menu button on narrow screens,medium,2
+NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px width and a usable layout at 1280 px,high,1
+NFR-02,NFR,,Accessibility: alt text on images semantic landmarks one h1 per page skip link keyboard focus and readable contrast,high,2
+NFR-03,NFR,,Privacy: no phone number home address grades documents or student ID is published,high,1
+NFR-04,NFR,,Security: HTTPS only no third-party scripts no secrets in the repository and no login,high,1
+NFR-05,NFR,,Performance: no external requests and each page loads in under 500 KB,medium,2
+NFR-06,NFR,,Maintainability: all translatable text lives in one data file and there is no build step,medium,2
+NFR-07,NFR,,Usability: language buttons are visible without scrolling on every page,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in my own language so that I understand it,high,1
+AC-01,AC,US-01,"Given any main page, When I click KK RU or EN, Then the text and html lang change to that language",high,1
+US-02,US,FR-02,As a returning visitor I want my language remembered so that I do not choose it again,high,1
+AC-02,AC,US-02,"Given I chose RU, When I open another page or reload, Then it is still shown in Russian",high,1
+US-03,US,FR-03,As a recruiter I want to see who Adil is and where he studies so that I can judge fit quickly,high,1
+AC-03,AC,US-03,"Given the home page, When it loads, Then the introduction the photo with alt text and the education section are visible",high,1
+US-04,US,FR-05,As a classmate I want to see which subjects Adil studies so that I can compare courses,high,1
+AC-04,AC,US-04,"Given the Study page, When it opens, Then six current and several completed subjects are listed and no grades are shown",high,1
+US-05,US,FR-06,As a recruiter I want to open Adil's projects so that I can see his code,medium,1
+AC-05,AC,US-05,"Given the Study page, When I click a project link, Then a public GitHub page opens in a new tab with rel noopener",medium,1
+US-06,US,FR-08,As a visitor I want to contact Adil without a form so that my data is not collected,high,2
+AC-06,AC,US-06,"Given the Contact page, When it opens, Then Telegram email and GitHub links and the privacy section are shown",high,2
+US-07,US,FR-10,As a phone user I want a compact menu so that navigation is easy on a small screen,medium,2
+AC-07,AC,US-07,"Given a 375 px wide screen, When I tap the menu button, Then the navigation opens and Escape closes it",medium,2
+AC-08,AC,US-07,"Given a 375 px wide screen, When I open any page in any language, Then there is no horizontal scrolling",high,2
+US-08,US,FR-09,As a screen reader user I want the page title and language declared correctly so that text is read properly,medium,2
+AC-09,AC,US-08,"Given I selected KK, When the page updates, Then the title and meta description are in Kazakh and html lang is kk",medium,2

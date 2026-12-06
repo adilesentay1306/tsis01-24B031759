@@ -1,0 +1,4 @@
+URL: https://
+Commit: v1.0
+Test credentials: not required
+Known limitations: Static site without login or contact form; Kazakh and Russian texts were drafted with AI assistance.

@@ -1,0 +1,41 @@
+classDiagram
+    class HtmlPage {
+        index.html
+        study.html
+        life.html
+        contact.html
+        data-i18n keys
+        data-section blocks
+    }
+    class I18nData {
+        window.I18N
+        en : key to text
+        ru : key to text
+        kk : key to text
+    }
+    class AppJs {
+        initialLang()
+        applyLang(lang)
+        setLang(lang)
+        menu toggle
+    }
+    class StyleCss {
+        colour tokens
+        layout grid
+        mobile breakpoint 720px
+        reduced motion
+    }
+    class Assets {
+        photo.jpg
+        favicon.svg
+    }
+    class LocalStorage {
+        key lang
+    }
+    HtmlPage --> StyleCss : links
+    HtmlPage --> I18nData : loads script
+    HtmlPage --> AppJs : loads script
+    HtmlPage --> Assets : shows
+    AppJs --> I18nData : reads texts
+    AppJs --> LocalStorage : saves language
+    AppJs --> HtmlPage : updates DOM

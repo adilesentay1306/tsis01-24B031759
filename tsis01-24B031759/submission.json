@@ -1,0 +1,20 @@
+{
+  "student_id": "24B031759",
+  "full_name": "Adil Yessentay",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://",
+  "repo_url": "https://github.com/adilesentay1306/tsis01-24B031759",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude (claude.ai)",
+  "vibe_project_url": "https://",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Static site without login or contact form",
+    "Kazakh and Russian texts were drafted with AI assistance"
+  ]
+}

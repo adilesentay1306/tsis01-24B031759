@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (page)
+    participant A as app.js
+    participant D as i18n-data.js
+    participant S as localStorage
+    V->>B: Open study.html
+    B->>A: Script runs on load
+    A->>A: Read ?lang= parameter
+    A->>S: getItem("lang")
+    S-->>A: "ru" or nothing
+    A->>D: Look up dictionary (default en)
+    D-->>A: Texts for the language
+    A->>B: Replace text, alt, aria-label, title, meta description
+    A->>B: Set html lang and aria-pressed on buttons
+    V->>B: Click KK button
+    B->>A: click event
+    A->>S: setItem("lang", "kk")
+    A->>D: Look up kk dictionary
+    A->>B: Update page and html lang="kk"

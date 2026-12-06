@@ -1,0 +1,9 @@
+flowchart TD
+    H["Home (index.html)<br/>intro, education"] --> S["Study (study.html)<br/>subjects, projects"]
+    H --> L["Beyond class (life.html)<br/>hobbies, achievements, plans"]
+    H --> C["Contact (contact.html)<br/>contact links, privacy"]
+    S --- L
+    L --- C
+    H -. "KK / RU / EN buttons on every page" .-> H
+    S -. external .-> GH["GitHub repositories"]
+    C -. external .-> EXT["Telegram, email, GitHub"]

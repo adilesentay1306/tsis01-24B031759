@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adil Yessentay: Home</title>
+<meta name="description" content="Personal website of Adil Yessentay, Information Systems student at KBTU.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html">Adil Yessentay</a>
+  <div class="header-tools">
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria-label="lang.label"><button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">KK</button><button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">RU</button><button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="false">EN</button></div>
+    <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav"><span data-i18n="menu">Menu</span></button>
+  </div>
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-aria-label="nav.label"><ul><li><a href="index.html" aria-current="page" ><span data-i18n="nav.home">Home</span></a></li><li><a href="study.html" ><span data-i18n="nav.study">Study</span></a></li><li><a href="life.html" ><span data-i18n="nav.life">Beyond class</span></a></li><li><a href="contact.html" ><span data-i18n="nav.contact">Contact</span></a></li></ul></nav>
+</header>
+<main id="main">
+
+<section class="hero" data-section="intro" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <p class="kicker" data-i18n="hero.kicker">Information Systems · KBTU</p>
+    <h1 id="hero-title" data-i18n="hero.title">Hi, I'm Adil.</h1>
+    <p class="lead" data-i18n="hero.lead">I'm a third-year Information Systems student at KBTU. I like programming, contest problems and sport, and I want to become a data or ML engineer.</p>
+    <p class="actions"><a class="btn btn-primary" href="study.html" data-i18n="hero.cta.study">See my studies</a>
+    <a class="btn btn-ghost" href="contact.html" data-i18n="hero.cta.contact">Contact me</a></p>
+  </div>
+  <div class="hero-art">
+    <div class="photo-frame"><img src="assets/photo.jpg" width="600" height="919" alt="Portrait of Adil Yessentay sitting on a stool in a bright studio, wearing a dark jacket over a white T-shirt" data-i18n-alt="photo.alt"></div>
+  </div>
+</section>
+<section class="block" data-section="education" aria-labelledby="edu-title">
+  <h2 data-i18n="edu.title" id="edu-title">Education</h2>
+  <ol class="timeline">
+    <li class="card"><h3 data-i18n="edu.school.name">Daryn School, Karaganda</h3><p data-i18n="edu.school.desc">High school before university.</p></li>
+    <li class="card"><h3 data-i18n="edu.uni.name">Kazakh-British Technical University (KBTU)</h3><p data-i18n="edu.uni.desc">Major: Information Systems, year 3. Current courses are listed on the Study page.</p></li>
+  </ol>
+</section>
+</main>
+<footer class="site-footer">
+  <p>© 2026 Adil Yessentay</p>
+  <p><span data-i18n="footer.ai">Built with AI assistance (Claude) as part of a university course.</span></p>
+</footer>
+<script src="js/i18n-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

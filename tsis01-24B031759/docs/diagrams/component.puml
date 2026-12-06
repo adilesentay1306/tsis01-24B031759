@@ -1,0 +1,26 @@
+@startuml
+title Website components (static site on InfinityFree)
+package "src/ (uploaded to htdocs)" {
+  [index.html] as H1
+  [study.html] as H2
+  [life.html] as H3
+  [contact.html] as H4
+  [css/style.css] as CSS
+  [js/i18n-data.js] as DATA
+  [js/app.js] as APP
+  [assets/photo.jpg] as IMG
+}
+database "Browser localStorage\n(key: lang)" as LS
+H1 ..> CSS
+H2 ..> CSS
+H3 ..> CSS
+H4 ..> CSS
+H1 ..> APP
+H2 ..> APP
+H3 ..> APP
+H4 ..> APP
+H1 ..> DATA
+APP --> DATA : reads texts
+APP --> LS : saves language
+H1 --> IMG
+@enduml

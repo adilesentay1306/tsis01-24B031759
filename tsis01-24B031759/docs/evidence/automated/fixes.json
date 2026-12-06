@@ -1,0 +1,6 @@
+{
+ "T-06": "Not a site defect: the sandbox proxy where this run was made returns 403 for every github.com request. Re-run on the author's own computer.",
+ "T-17": "Found by the agentic review (R-01). Failed before the fix: language reset to en when localStorage is blocked. Fixed in js/app.js: internal links now carry ?lang=.",
+ "T-18": "Found by the agentic review (R-02). Failed before the fix: no CSP. Added a CSP meta tag to all 4 pages.",
+ "T-19": "Found by the agentic review (R-03). Failed before the fix: focus was lost after Escape. Fixed in js/app.js: focus returns to the menu button."
+}
