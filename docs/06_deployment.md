@@ -8,7 +8,7 @@
 
 ## Public URL
 
-<<https://adilyessentay.ifree.page>>
+https://adilyessentay.ifree.page
 
 ## Release tag
 
@@ -16,7 +16,7 @@
 
 ## Launch date
 
-<<2026-12-06>>
+2026-12-06
 
 ## Screenshots
 

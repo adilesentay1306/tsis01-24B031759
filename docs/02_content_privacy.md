@@ -7,7 +7,7 @@ All texts exist in the three languages in `src/js/i18n-data.js` (87 keys per lan
 | Item | Page | Languages | Source / owner |
 | --- | --- | --- | --- |
 | Introduction text | Home | kk, ru, en | Written by AI from the author's facts, reviewed by the author |
-| Portrait photo (+ alt text) | Home | alt in kk, ru, en | Photo of the author, supplied by him; photographer: <<PHOTOGRAPHER>> (see `LICENSES.md`) |
+| Portrait photo (+ alt text) | Home | alt in kk, ru, en | Photo of the author, supplied by him; photographer: published with the author's permission (see `LICENSES.md`)|
 | Education: Daryn School (Karaganda), KBTU, Information Systems year 3 | Home | kk, ru, en | Author |
 | 13 subject names and one-line descriptions | Study | kk, ru, en | Course names taken from the author's own course list; descriptions written generically |
 | 3 project links | Study | kk, ru, en | Public GitHub repositories |
@@ -35,7 +35,7 @@ No certificates, third-party icons or external images are used.
 
 ## Permissions
 
-- Photo: the author is the person shown. The photographer is <<PHOTOGRAPHER>> and agreed to the publication.
+- Photo: the author is the person shown and agreed to the publication.
 - Teammates: no names or photos published. Linking to their public repositories only. The author should tell them about the link.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
