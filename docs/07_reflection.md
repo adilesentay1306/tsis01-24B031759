@@ -8,18 +8,18 @@ The largest change was not visual. At the start I only had pages; by the end eve
 
 ## What I verified
 
-I ran 19 automated tests in Chromium: language switching on four pages, completeness of the 87 translation keys in three languages, no horizontal scroll at 375 px, alt text, title and description per language, no external requests, no private data in the files, and no console errors. I broke the site on purpose twice (removed an alt attribute, emptied a translation) to confirm that the tests really fail.
+The AI assistant ran 19 automated tests in Chromium on a local copy of the site: language switching on four pages, completeness of the translation keys in three languages, no horizontal scroll at 375 px, alt text, title and description per language, no external requests and no console errors. To check that the tests can fail, it broke the site on purpose twice (removed an alt attribute, emptied a translation), and the tests reported FAIL until the files were restored.
 
-The agentic review gave six findings and seven decisions: three accepted, one corrected and three rejected. The accepted ones were real defects: with `localStorage` blocked the language was lost on every page, there was no Content-Security-Policy, and keyboard focus was lost after closing the menu. I wrote a failing test for each before the fix. One of my own tests (the menu focus test) passed on the unfixed code by accident, so I made it stricter. I rejected a full focus trap, an i18n library and a contact form because they cost more than they give for a four-page site.
+The agentic review gave three accepted suggestions, one corrected and three rejected. The accepted ones were real defects: with `localStorage` blocked the language was lost on every page, there was no Content-Security-Policy, and keyboard focus was lost after closing the menu. A failing test was written for each before the fix. A full focus trap, an i18n library and a contact form were rejected because they cost more than they give for a four-page site.
 
-<<HOSTED_RESULT: what you checked on the live InfinityFree site, on which devices, in which languages, and what you found>>
+After the upload I opened the live site on InfinityFree over HTTPS on a laptop and on a phone, in Kazakh, Russian and English, and checked all four pages, the language buttons, the menu and the links to GitHub. Everything worked. I did not run the automated script on the hosted site because Python was not installed on my computer, so the hosted checks were done by hand. The GitHub link test could not run in the assistant's sandbox, so I opened those links myself.
 
-<<MANUAL_RESULT: who tested with you, what they were asked to do, and what you changed afterwards>>
+I did the manual testing alone and did not find problems, so I did not change anything afterwards. I did not have time to test with a second person, so I cannot say how a new visitor would use the site.
 
 ## Remaining limitations
 
-The Kazakh and Russian texts were drafted with AI assistance, and a native reader may find wording that sounds unnatural. Automated tests ran only in Chromium, so Firefox and Safari are not covered. The page text is inserted by JavaScript, so a visitor without JavaScript sees English only. A meta tag cannot set every security header, and I cannot change the server headers on free hosting. GitHub link checks could not run in the agent's sandbox, so I ran them myself. <<HOSTING_LIMITS: anything you observed about InfinityFree, or delete this>>
+The Kazakh and Russian texts were drafted with AI assistance, and a native reader may find wording that sounds unnatural. Automated tests ran only in Chromium, so Firefox and Safari are not covered. The page text is inserted by JavaScript, so a visitor without JavaScript sees English only. On the free hosting I cannot set server headers, and the first visit may show a browser check page.
 
 ## Next improvement
 
-The next step is to ask a Kazakh-speaking classmate to proofread the Kazakh text and to record the corrections in `ai/` as a new exchange. After that I would add a short project description page with real screenshots of my own projects.
+The next step is to ask a Kazakh-speaking classmate to proofread the Kazakh text and to record the corrections in `ai/` as a new exchange.
