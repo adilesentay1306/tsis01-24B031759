@@ -8,7 +8,7 @@
 
 ## Public URL
 
-<<SITE_URL>>
+<<https://adilyessentay.ifree.page>>
 
 ## Release tag
 
@@ -16,16 +16,19 @@
 
 ## Launch date
 
-<<LAUNCH_DATE>>
+<<2026-12-06>>
 
 ## Screenshots
 
-<<SCREENSHOTS: list the files in docs/evidence/ with the hosted site, for example hosted_home_desktop_kk.png, hosted_home_mobile_ru.png, hosted_study_mobile_en.png>>
+Hosted site, taken after the upload, in `docs/evidence/`:
+
+- Laptop: `hosted_home_desktop_kk.png`, `hosted_home_desktop_ru.png`, `hosted_home_desktop_en.png`
+- Phone: `hosted_home_mobile_kk.jpg`, `hosted_home_mobile_ru.jpg`, `hosted_home_mobile_en.jpg`
 
 ## Checks on hosted site
 
-Run on the author's computer: `python3 docs/evidence/automated/run_tests.py <SITE_URL>`, then `python3 docs/evidence/automated/sync_csv.py`. The hosted results are stored as T-20 to T-38 in `tests.csv`. Manual check on a phone and a computer in all three languages: <<HOSTED_MANUAL_CHECK>>
+After the upload I opened the live site over HTTPS on a laptop and on a phone and checked all four pages (Home, Study, Beyond class, Contact) in Kazakh, Russian and English. The language buttons switch the text, the menu button works on the phone, there are no broken images and no sideways scrolling. I also opened the three GitHub links on the Study page and the contact links, and all of them opened. The automated script was not run against the hosted site because Python was not installed on my computer, so the hosted checks are manual. The automated results (T-01 to T-19) are from the local run.
 
 ## Hosting limitations
 
-<<HOSTING_LIMITS>>
+InfinityFree is free hosting. On the first visit it can show a short browser check and add `?i=1` to the address; the real address of the site is `https://adilyessentay.ifree.page`. I cannot change the server headers on free hosting, so security is limited to the meta tags in the pages.

@@ -34,7 +34,15 @@ Limits: tests run only in Chromium, so browser compatibility (Firefox, Safari) i
 
 ## Manual user testing
 
-<<MANUAL_TEST: tester (initials, with permission), device and browser, languages tried, tasks done (find education, switch language, open a project, find the contact), what went wrong, what was fixed>>
+Tester: the author (Adil Yessentay). Devices: a laptop and a phone. Languages tried: kk, ru, en.
+
+Tasks done: find the education information, switch the language, open a project link, find the contact, open the menu on the phone.
+
+Result: all tasks worked on the hosted site in all three languages. All four pages opened, the language was kept when moving between pages, the three GitHub links on the Study page and the contact links opened.
+
+Problems found: none on the hosted site. Changes made afterwards: none.
+
+Limit: this manual testing was done by the author only. A test with a second person has not been done yet, so the picture of how a new visitor uses the site is incomplete.
 
 ## Defects and corrections
 
